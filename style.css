@@ -93,6 +93,10 @@
     font-family: "Inter", sans-serif;
 }
 
+.product-card img {
+        max-width: 100%;
+    }
+
 #nav,
 #hero,
 #category,
@@ -177,11 +181,14 @@
     border: none;
     border-top-left-radius: 0;
     border-bottom-left-radius: 0;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
     font-size: 16px;
     font-weight: 400;
     background-image: linear-gradient(to bottom, #FF589B, #FF136F);
     color: white;
     cursor: pointer;
+    
 
 }
 
